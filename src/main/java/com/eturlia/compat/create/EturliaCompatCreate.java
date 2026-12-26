@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.eturlia.compat.create;
 
 import com.eturlia.compat.create.network.RegionAwareKineticNetwork;
@@ -48,7 +54,10 @@ import org.slf4j.LoggerFactory;
  * @see CrossRegionExplosionHandler
  */
 @Mod(EturliaCompatCreate.MOD_ID)
+@InflexusProprietary
 public class EturliaCompatCreate {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_3e06e10ea018044d2cf60767";
 
     /** Mod identifier used in {@code neoforge.mods.toml} and registration. */
     public static final String MOD_ID = "eturlia_compat_create";
